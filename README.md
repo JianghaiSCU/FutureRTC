@@ -1,4 +1,4 @@
-# FutureRTC: Real-Time Robot Execution with Anticipatory-Conditioned Action Chunking
+# [AAAI 2027] FutureRTC: Real-Time Robot Execution with Anticipatory-Conditioned Action Chunking
 <h4 align="center">Hai Jiang<sup>1</sup>, Yixian Zou<sup>2</sup>, Binbin Liang<sup>1</sup>, Boqian Liu<sup>3</sup>, Fanman Meng<sup>2</sup>, Shuaicheng Liu<sup>2</sup></center>
 <h4 align="center">1.Sichuan University,
 <h4 align="center">2.University of Electronic Science and Technology of China,</center></center>
